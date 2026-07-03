@@ -2,6 +2,8 @@
 
 Detailed step-by-step playbooks for the `managedcleanroom` command groups. Collect required inputs before each command; never infer or hardcode sample names (e.g. woodgrove, northwind).
 
+> **Backup scripts**: If the user can't prepare resources or a request body for a step, offer the matching helper in [helper-scripts.md](helper-scripts.md).
+
 ## Readiness Checklist
 
 Run before the first operation in a session.

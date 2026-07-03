@@ -1,5 +1,5 @@
 ---
-name: azure-managed-cleanroom
+name: azure-cleanroom
 description: "Azure Confidential Clean Room (ACCR) managed tooling for multi-party data collaboration. Guides end-to-end workflows: create/manage collaboration ARM resources, accept invitations, onboard and publish datasets, author/approve/run Spark SQL queries, monitor runs, retrieve output, and inspect audit events. USE FOR: managed cleanroom, confidential clean room, ACCR, cleanroom collaboration, publish dataset to cleanroom, run cleanroom query, approve query, enable analytics workload, overlap analysis, clean room data sharing, managedcleanroom commands. DO NOT USE FOR: general Azure storage (use azure-storage), non-confidential data pipelines, unrelated Azure services."
 license: MIT
 metadata:
@@ -51,7 +51,7 @@ Route each request to the correct group under the `managedcleanroom` area:
 | `auditevents` | Audit trail | `list` |
 | `dashboard` | Monitoring | `open-grafana` |
 
-> ⚠️ For frontend/data-plane calls, pass `allow-untrusted-cert=true`. Prefer user-provided endpoints; otherwise derive `https://prod.workload-frontend<region>.cleanroom.cloudapp.azure.net` and confirm.
+> ⚠️ For frontend/data-plane calls, pass `allow-untrusted-cert=true`. Use `https://prod.workload-frontendwestus.cleanroom.cloudapp.azure.net` endpoint for making all the frontend /data-plane calls; otherwise derive `https://prod.workload-frontend<region>.cleanroom.cloudapp.azure.net` and confirm.
 
 ## Operating Loop
 
@@ -74,6 +74,8 @@ Route each request to the correct group under the `managedcleanroom` area:
 
 Detailed step-by-step playbooks: [references/workflows.md](references/workflows.md).
 Full SDK CLI walkthrough (generic, role-based): [references/end-to-end-sdk.md](references/end-to-end-sdk.md).
+
+> If a step needs resource setup or a request body the user can't prepare, offer the matching backup script in [references/helper-scripts.md](references/helper-scripts.md).
 
 ## Error Handling
 
