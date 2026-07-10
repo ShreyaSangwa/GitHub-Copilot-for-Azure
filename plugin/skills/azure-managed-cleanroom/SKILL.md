@@ -1,5 +1,5 @@
 ---
-name: azure-cleanroom
+name: azure-managed-cleanroom
 description: "Azure Confidential Clean Room (ACCR) managed tooling for multi-party data collaboration. Guides end-to-end workflows: create/manage collaboration ARM resources, accept invitations, onboard and publish datasets, author/approve/run Spark SQL queries, monitor runs, retrieve output, and inspect audit events. USE FOR: managed cleanroom, confidential clean room, ACCR, cleanroom collaboration, publish dataset to cleanroom, run cleanroom query, approve query, enable analytics workload, overlap analysis, clean room data sharing, managedcleanroom commands. DO NOT USE FOR: general Azure storage (use azure-storage), non-confidential data pipelines, unrelated Azure services."
 license: MIT
 metadata:
